@@ -1,0 +1,13 @@
+
+
+# Ignore common development files
+.DS_Store
+Thumbs.db
+*.log
+
+# Ignore sensitive configuration files (if any)
+config_local.php
+
+# Ignore temporary files
+*.tmp
+*.bak
